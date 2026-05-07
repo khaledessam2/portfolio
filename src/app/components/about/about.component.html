@@ -1,0 +1,78 @@
+<section id="about" class="about section-padding">
+  <div class="container">
+    <div class="about-grid">
+
+      <!-- Left: Visual card -->
+      <div class="about-visual" scrollAnimate="fade-right">
+        <div class="avatar-card">
+          <div class="avatar-ring">
+            <div class="avatar-inner">
+              <span class="avatar-initials">KE</span>
+            </div>
+          </div>
+          <div class="avatar-badge">
+            <span>🚀</span>
+            <span>Open to Opportunities</span>
+          </div>
+        </div>
+
+        <div class="stats-grid">
+          @for (stat of stats; track stat.label; let i = $index) {
+            <div class="stat-card" #statEl>
+              <div class="stat-value">
+                {{ displayValues[i] }}{{ stat.suffix }}
+              </div>
+              <div class="stat-label">{{ stat.label }}</div>
+            </div>
+          }
+        </div>
+      </div>
+
+      <!-- Right: Text -->
+      <div class="about-text">
+        <div scrollAnimate="fade-left" [animDelay]="100">
+          <span class="section-tag">About Me</span>
+          <h2 class="section-title">
+            Building the web,<br>
+            <span class="gradient-text">one pixel at a time</span>
+          </h2>
+        </div>
+
+        <p class="about-desc" scrollAnimate="fade-left" [animDelay]="200">
+          I'm a passionate Frontend Developer specializing in Angular. I craft fast, accessible, and visually stunning web applications with a strong eye for UI/UX and pixel-perfect detail.
+        </p>
+
+        <p class="about-desc" scrollAnimate="fade-left" [animDelay]="280">
+          Currently working at <strong>LeanAcademy</strong>, where I build engaging e-learning interfaces that empower thousands of learners daily.
+        </p>
+
+        <div class="about-highlights" scrollAnimate="fade-left" [animDelay]="360">
+          <div class="highlight">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+            Clean, maintainable code architecture
+          </div>
+          <div class="highlight">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+            Performance-first development mindset
+          </div>
+          <div class="highlight">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+            Collaborative team player & mentor
+          </div>
+          <div class="highlight">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+            Passionate about open source
+          </div>
+        </div>
+
+        <div class="about-actions" scrollAnimate="fade-left" [animDelay]="440">
+          <a href="#" class="btn-primary" download>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+            Download CV
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>

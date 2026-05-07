@@ -1,0 +1,39 @@
+<section id="skills" class="skills section-padding">
+  <div class="container">
+    <div class="skills-header" scrollAnimate="fade-up">
+      <span class="section-tag">My Skills</span>
+      <h2 class="section-title">Technologies I <span class="gradient-text">work with</span></h2>
+      <p class="section-subtitle">I constantly learn and adapt to new technologies to deliver the best solutions.</p>
+    </div>
+
+    <!-- Tabs -->
+    <div class="tabs" scrollAnimate="fade-up" [animDelay]="150">
+      @for (tab of tabs; track tab.id) {
+        <button class="tab" [class.active]="activeTab() === tab.id" (click)="setTab(tab.id)">
+          {{ tab.label }}
+        </button>
+      }
+    </div>
+
+    <!-- Skills grid -->
+    <div class="skills-grid">
+      @for (skill of currentSkills; track skill.name; let i = $index) {
+        <div class="skill-card" scrollAnimate="scale" [animDelay]="i * 80">
+          <div class="skill-icon">{{ skill.icon }}</div>
+          <div class="skill-info">
+            <div class="skill-name-row">
+              <span class="skill-name">{{ skill.name }}</span>
+              <span class="skill-pct">{{ skill.level }}%</span>
+            </div>
+            <div class="skill-bar-track">
+              <div class="skill-bar-fill"
+                   [style.--w]="skill.level + '%'"
+                   [style.background]="'linear-gradient(90deg, ' + skill.color + ', ' + skill.color + 'aa)'">
+              </div>
+            </div>
+          </div>
+        </div>
+      }
+    </div>
+  </div>
+</section>
